@@ -1,0 +1,13 @@
+# Data files (avoid committing Kaggle datasets)
+train.csv
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS/editor
+.DS_Store
+.vscode/
